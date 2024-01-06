@@ -9,7 +9,7 @@ All user-made and inbuilt levels are encoded using `json` - this allows for easy
 This section contains the beatmap schema - i.e. rules and specifications for the beatmap `json` encoding. This schema is a standardized blueprint, enabling developers to create, interpret, and validate the expected structure of the associated JSON data from a formal set of specifications. (🤓)
 
 
-##### `level` Object
+#### `level` Object
 The 'level' object is the highest level object of a beatmap file, and stores the level metadata, resources and the list of events to be scheduled within the level.
 
 | Field     | Type   | Description                                       |
