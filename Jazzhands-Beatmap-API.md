@@ -14,15 +14,15 @@ The 'level' object is the highest level object of a beatmap file, and stores the
 
 | Field     | Type   | Description                                       |
 |-----------|--------|---------------------------------------------------|
-| `leveldata`| Object | Metadata and information about the game level.    |
+| `level_data`| Object | Metadata and information about the game level.    |
 | `events`   | Array  | List of events defining interactive elements.     |
 
-#### `leveldata` Object
-The 'leveldata' object is stored within the 'level' object and stores metadata about the level, such as the level name, description, background, and song reference.
+#### `level_data` Object
+The 'level_data' object is stored within the 'level' object and stores metadata about the level, such as the level name, description, background, and song reference.
 
 | Field        | Type   | Description                                       |
 |--------------|--------|---------------------------------------------------|
-| `levelname`  | String | Name of the game level.                           |
+| `level_name`  | String | Name of the game level.                           |
 | `description`| String | Description providing context or details.         |
 | `background` | String | Path to the image file for the level's background.|
 | `song`       | String | Path to the audio file for the level's soundtrack. |
