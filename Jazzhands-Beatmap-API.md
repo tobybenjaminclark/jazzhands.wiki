@@ -41,7 +41,7 @@ The beat event data is related to the 'beat' event, which is when the symbol app
 
 | Field    | Type   | Description                                   |
 |----------|--------|-----------------------------------------------|
-| `time`   | Float  | Time in seconds when the beat event occurs.   |
+| `time`   | Int    | Time in ms when the beat event occurs.        |
 | `symbol` | String | Symbol associated with the beat event.        |
 | `side`   | String | Side associated with the beat event.          |
 
