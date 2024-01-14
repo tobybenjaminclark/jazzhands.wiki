@@ -1,11 +1,5 @@
 ## Beatmaps
 
-### Symbol Types
-
-Symbol can be one of OPEN_PALM CLOSED_FIST POINTING_UP THUMBS_UP THUMBS_DOWN VICTORY
-
-Side can be one of LEFT RIGHT
-
 ### What is a beatmap?
 In Jazzhands, a 'beatmap' is used to dynamically schedule predefined events within a level. Furthermore, they are responsible for providing the level metadata and any assets/music used. To allow for community-content: Jazzhands supports external beatmaps, allowing for users to define custom levels, which are portable to any Jazzhands installation.
 
@@ -49,8 +43,8 @@ The beat event data is related to the 'beat' event, which is when the symbol app
 | Field    | Type   | Description                                   |
 |----------|--------|-----------------------------------------------|
 | `time`   | Int    | Time in ms when the beat event occurs.        |
-| `symbol` | String | Symbol associated with the beat event.        |
-| `side`   | String | Side associated with the beat event.          |
+| `symbol` | String in **Symbols** | Symbol associated with the beat event.        |
+| `side`   | String in **Sides** | Side associated with the beat event.          |
 
 #### `event_data` for `hold`
 This beat event data is related to the 'hold' event, which is when the symbol appears on the screen, and the user has to hold the symbol for a specific amount of time to match it. It stores the specific attributes needed for the 'hold' event instance.
@@ -59,6 +53,11 @@ This beat event data is related to the 'hold' event, which is when the symbol ap
 |-------------|--------|------------------------------------------------|
 | `start_time`| Float  | Time in seconds when the hold event starts.     |
 | `end_time`  | Float  | Time in seconds when the hold event ends.       |
-| `symbol`    | String | Symbol associated with the hold event.          |
-| `side`      | String | Side associated with the hold event.            |
+| `symbol`    | String in **Symbols** | Symbol associated with the hold event.          |
+| `side`      | String in **Sides** | Side associated with the hold event.            |
 
+### Symbols
+Symbols is the list of supported gestures in Jazzhands. This represents the hand gesture the user has to hold, to satisfy the event. Symbols are **case-sensitive** and must be one of the following: `OPEN_PALM`, `CLOSED_FIST`, `POINTING_UP`, `THUMBS_UP`, `THUMBS_DOWN`, `VICTORY`
+
+### Sides
+Side can be one of LEFT RIGHT
