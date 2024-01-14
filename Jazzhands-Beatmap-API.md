@@ -59,5 +59,16 @@ This beat event data is related to the 'hold' event, which is when the symbol ap
 ### Symbols
 Symbols is the list of supported gestures in Jazzhands. This represents the hand gesture the user has to hold, to satisfy the event. Symbols are **case-sensitive** and must be one of the following: `OPEN_PALM`, `CLOSED_FIST`, `POINTING_UP`, `THUMBS_UP`, `THUMBS_DOWN`, `VICTORY`
 
+| Symbol           | Description | Value                          |
+|-------------------------|-------------|--------------------------------|
+| Symbol                  |             | Flashforge Creator 3           |
+| Filament Type           |             | PLA (GEEETECH)                 |
+| ☝️ Pointing Up    |             | 220°C                          |
+| Build Plate Temperature |             | 65°C                           |
+| Infil Type              |             | Hexagonal                      |
+| Infil Percentage        |             | 40% (increase for strength)    |
+| Generate Supports       |             | Yes, lattice-type reccommended |
+| Generate Brim           |             | Yes, 3mm thick, 6mm reach      |
+
 ### Sides
 Side can be one of LEFT RIGHT
