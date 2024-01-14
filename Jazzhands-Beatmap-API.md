@@ -59,16 +59,15 @@ This beat event data is related to the 'hold' event, which is when the symbol ap
 ### Symbols
 Symbols is the list of supported gestures in Jazzhands. This represents the hand gesture the user has to hold, to satisfy the event. Symbols are **case-sensitive** and must be one of the following: `OPEN_PALM`, `CLOSED_FIST`, `POINTING_UP`, `THUMBS_UP`, `THUMBS_DOWN`, `VICTORY`
 
-| Symbol           | Description | Value                          |
-|-------------------------|-------------|--------------------------------|
-| Symbol                  |             | Flashforge Creator 3           |
-| Filament Type           |             | PLA (GEEETECH)                 |
-| ☝️ Pointing Up    |             | 220°C                          |
-| Build Plate Temperature |             | 65°C                           |
-| Infil Type              |             | Hexagonal                      |
-| Infil Percentage        |             | 40% (increase for strength)    |
-| Generate Supports       |             | Yes, lattice-type reccommended |
-| Generate Brim           |             | Yes, 3mm thick, 6mm reach      |
+| Symbol           | Description            | Value                          |
+|------------------|------------------------|--------------------------------|
+| ✋ Open Hand     | Hand up, Open Palm     | `OPEN_HAND`                    |
+| ✊ Closed Fist   | Hand up, Closed Fist   | `CLOSED_FIST`                  |
+| ☝️ Pointing Up    | Hand up, Pointing up   | `POINTING_UP`                  |
+| 👍 Thumbs Up |   | Thumbs Up (Side on)    | `THUMBS_UP`                    |
+| 👎 Thumbs Down   | Thumbs Down (Side on)  | `THUMBS_DOWN`                  |
+| ✌️ Victory/Peace  | Hand up, Peace/Victory | `VICTORY                       |
+
 
 ### Sides
-Side can be one of LEFT RIGHT
+Sides/Side represents what hand the user has to use to satisfy the event. This is simpler, and can be one of `LEFT` or `RIGHT`. It is possible for the user to have to hold both hands up, but this must be done through the use of 2 event instances; with one being bound to the `LEFT` side, and the other to the `RIGHT` side.
