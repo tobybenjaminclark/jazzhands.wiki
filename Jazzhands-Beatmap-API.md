@@ -1,4 +1,11 @@
 ## Beatmaps
+
+### Symbol Types
+
+Symbol can be one of OPEN_PALM CLOSED_FIST POINTING_UP THUMBS_UP THUMBS_DOWN VICTORY
+
+Side can be one of LEFT RIGHT
+
 ### What is a beatmap?
 In Jazzhands, a 'beatmap' is used to dynamically schedule predefined events within a level. Furthermore, they are responsible for providing the level metadata and any assets/music used. To allow for community-content: Jazzhands supports external beatmaps, allowing for users to define custom levels, which are portable to any Jazzhands installation.
 
