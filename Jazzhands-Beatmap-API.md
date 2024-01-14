@@ -67,7 +67,7 @@ Symbols is the list of supported gestures in Jazzhands. This represents the hand
 | ✋ Open Hand     | Hand up, Open Palm     | `OPEN_HAND`                    |
 | ✊ Closed Fist   | Hand up, Closed Fist   | `CLOSED_FIST`                  |
 | ☝️ Pointing Up    | Hand up, Pointing up   | `POINTING_UP`                  |
-| 👍 Thumbs Up |   | Thumbs Up (Side on)    | `THUMBS_UP`                    |
+| 👍 Thumbs Up     | Thumbs Up (Side on)    | `THUMBS_UP`                    |
 | 👎 Thumbs Down   | Thumbs Down (Side on)  | `THUMBS_DOWN`                  |
 | ✌️ Victory/Peace  | Hand up, Peace/Victory | `VICTORY                       |
 
