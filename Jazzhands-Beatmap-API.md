@@ -6,9 +6,10 @@ In Jazzhands, a 'beatmap' is used to dynamically schedule predefined events with
 ### How are beatmaps encoded?
 All user-made and inbuilt levels are encoded using `json` - this allows for easy parsing of the beatmap, leading to more optimised level generation times. More information about `json` is available [here](https://www.json.org/json-en.html). The schema for what each level should contain is detailed below, in the **Beatmap Schema** section. In the future, we aim to provide a visual interface for beatmap development.
 
+---
+
 ### Beatmap Schema
 This section contains the beatmap schema - i.e. rules and specifications for the beatmap `json` encoding. This schema is a standardized blueprint, enabling developers to create, interpret, and validate the expected structure of the associated JSON data from a formal set of specifications. (🤓)
-
 
 #### `level` Object
 The 'level' object is the highest level object of a beatmap file, and stores the level metadata, resources and the list of events to be scheduled within the level.
@@ -56,6 +57,8 @@ This beat event data is related to the 'hold' event, which is when the symbol ap
 | `symbol`    | String in **Symbols** | Symbol associated with the hold event.          |
 | `side`      | String in **Sides** | Side associated with the hold event.            |
 
+---
+
 ### Symbols
 Symbols is the list of supported gestures in Jazzhands. This represents the hand gesture the user has to hold, to satisfy the event. Symbols are **case-sensitive** and must be one of the following: `OPEN_PALM`, `CLOSED_FIST`, `POINTING_UP`, `THUMBS_UP`, `THUMBS_DOWN`, `VICTORY`
 
@@ -67,7 +70,6 @@ Symbols is the list of supported gestures in Jazzhands. This represents the hand
 | 👍 Thumbs Up |   | Thumbs Up (Side on)    | `THUMBS_UP`                    |
 | 👎 Thumbs Down   | Thumbs Down (Side on)  | `THUMBS_DOWN`                  |
 | ✌️ Victory/Peace  | Hand up, Peace/Victory | `VICTORY                       |
-
 
 ### Sides
 Sides/Side represents what hand the user has to use to satisfy the event. This is simpler, and can be one of `LEFT` or `RIGHT`. It is possible for the user to have to hold both hands up, but this must be done through the use of 2 event instances; with one being bound to the `LEFT` side, and the other to the `RIGHT` side.
