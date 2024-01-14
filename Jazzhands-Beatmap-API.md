@@ -69,7 +69,7 @@ Symbols is the list of supported gestures in Jazzhands. This represents the hand
 | ☝️ Pointing Up    | Hand up, Pointing up   | `POINTING_UP`                  |
 | 👍 Thumbs Up     | Thumbs Up (Side on)    | `THUMBS_UP`                    |
 | 👎 Thumbs Down   | Thumbs Down (Side on)  | `THUMBS_DOWN`                  |
-| ✌️ Victory/Peace  | Hand up, Peace/Victory | `VICTORY                       |
+| ✌️ Victory/Peace  | Hand up, Peace/Victory | `VICTORY`                      |
 
 ### Sides
 Sides/Side represents what hand the user has to use to satisfy the event. This is simpler, and can be one of `LEFT` or `RIGHT`. It is possible for the user to have to hold both hands up, but this must be done through the use of 2 event instances; with one being bound to the `LEFT` side, and the other to the `RIGHT` side.
