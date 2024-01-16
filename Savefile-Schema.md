@@ -1,10 +1,10 @@
-### What is a user?
-Whilst seemingly straightforward, a user in Jazzhands can be seen as a **profile & progress** i.e. attributes of the user, and attributes of the users achievements and progress (in all free play, story mode, and general tracking of game data & play statistics). At it's core, a user can be seen as the following:
+### What is a `Savefile`
+Whilst seemingly straightforward, a savefile in Jazzhands can be seen as a **profile & progress** i.e. attributes of the user, and attributes of the users achievements and progress (in all free play, story mode, and general tracking of game data & play statistics). At it's core, a user can be seen as the following:
 * **Player Attributes** (Username, Disc Colour etc...)
 * **Play Attributes** (Total Score, Total Number of Beats etc...)
 * **Progress** (For each level, highest score, number of attempts etc...)
 
-### How are users encoded?
+### How are Savefiles encoded?
 All users/saves are encoded using `json` - this allows for easy parsing of user statistics, leading to more optimised level generation times. More information about json is available [here](https://www.json.org/json-en.html). The schema for what each user instance should contain is detailed below, in the Savefile Schema section.
 
 ---
@@ -30,3 +30,6 @@ The `statistics` object stores all of a users primary data regarding their play 
 | `beats_hit`    | Integer | Total Number of beats the user has hit. |
 | `beats_missed` | Integer | Total Number of beats missed.           |
 | `songs_played` | Integer | Total Number of songs played.           |
+
+### How is level progress stored?
+Information on level completion is stored as part of the `leaderboard` rather than the direct `savefile` instance. This is to avoid hefty loading times on game entry, and allows this to be broken down & optimised into a per-level event. Why load 400 plays of a rock level, if the user is going to play techno? See the Leaderboard Schema section for more information.
