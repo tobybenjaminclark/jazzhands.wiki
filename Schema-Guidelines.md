@@ -1,4 +1,4 @@
-## Beatmaps
+# Beatmaps
 
 ### What is a beatmap?
 In Jazzhands, a 'beatmap' is used to dynamically schedule predefined events within a level. Furthermore, they are responsible for providing the level metadata and any assets/music used. To allow for community-content: Jazzhands supports external beatmaps, allowing for users to define custom levels, which are portable to any Jazzhands installation.
