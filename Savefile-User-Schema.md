@@ -22,3 +22,11 @@ The `savefile` object is the highest level object in the hierarchy. One, singula
 | `id`         | Integer      | Primary identifier of the save file. |
 | `statistics` | Object       | Savefile statistics & data           |
 
+#### `statistics` Object
+The `statistics` object stores all of a users primary data regarding their play experience. Primary data implies data that is directly collected, rather than calculated i.e. accuracy can be calculated as `hit beats / (hit beats + missed beats)` thus meaning the attribute `accuracy` is not stored as part of the schema instead being calculated at runtime.
+
+| Field          | Type    | Description                             |
+|----------------|---------|-----------------------------------------|
+| `beats_hit`    | Integer | Total Number of beats the user has hit. |
+| `beats_missed` | Integer | Total Number of beats missed.           |
+| `songs_played` | Integer | Total Number of songs played.           |
