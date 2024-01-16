@@ -6,3 +6,7 @@ Whilst seemingly straightforward, a user in Jazzhands can be seen as a **profile
 
 ## How are users encoded?
 All users/saves are encoded using `json` - this allows for easy parsing of user statistics, leading to more optimised level generation times. More information about json is available [here](https://www.json.org/json-en.html). The schema for what each user instance should contain is detailed below, in the Savefile Schema section.
+
+---
+
+## Savefile Schema
