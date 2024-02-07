@@ -9,7 +9,7 @@
 | frames                 | List[Frame]    | Frames in the cutscene                  |
 
 
-#### 'frame' Object
+#### `frame` Object
 
 | Field                  | Type           | Description                             |
 |------------------------|----------------|-----------------------------------------|
