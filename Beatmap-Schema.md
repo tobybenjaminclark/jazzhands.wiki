@@ -46,6 +46,15 @@ The beat event data is related to the 'beat' event, which is when the symbol app
 | `symbol` | String in **Symbols** | Symbol associated with the beat event.        |
 | `side`   | String in **Sides** | Side associated with the beat event.          |
 
+#### `event_data` for `bouldered_beat`
+The beat event data is related to the 'bouldered_beat' event, which is when a boulder falls, and only once hit with an amplification module can be destroyed, revealing the internal symbol which must be matched to get the point.
+
+| Field    | Type   | Description                                   |
+|----------|--------|-----------------------------------------------|
+| `time`   | Int    | Time in ms when the beat event occurs.        |
+| `symbol` | String in **Symbols** | Symbol internal of the boulder.        |
+| `side`   | String in **Sides** | Side associated with the beat event.          |
+
 #### `event_data` for `randombeat`
 The beat event data is related to the 'beat' event, which is when the symbol switches randomly as it appears on the screen and the user has to match it's final state (provided by the `symbol` parameter. It stores the specific attributes needed for the 'beat' event instance.
 
