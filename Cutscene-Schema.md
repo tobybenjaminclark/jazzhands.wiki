@@ -11,11 +11,12 @@
 
 #### `frame` Object
 
-| Field                  | Type           | Description                             |
-|------------------------|----------------|-----------------------------------------|
-| background             | string         | Path to background image                |
-| foreground             | string         | Path to foreground image/sprite         |
-| heading                | string         | Heading text                            |
-| body                   | string         | Body Text                               |
+| Field                  | Type           | Description                                          |
+|------------------------|----------------|------------------------------------------------------|
+| background             | string         | Path to background image (3072x2048)                 |
+| foreground             | string         | Path to foreground image/sprite   (1178x1899)        |
+| type                   | string         | Cutscene schematic. Either "dialogue" or "showcase". |
+| heading                | string         | Heading text                                         |
+| body                   | string         | Body Text                                            |
 
 
