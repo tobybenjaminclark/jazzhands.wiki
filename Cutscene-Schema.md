@@ -14,9 +14,13 @@
 | Field                  | Type           | Description                                          |
 |------------------------|----------------|------------------------------------------------------|
 | background             | string         | Path to background image (3072x2048)                 |
-| foreground             | string         | Path to foreground image/sprite   (1178x1899)        |
-| type                   | string         | Cutscene schematic. Either "dialogue" or "showcase". |
+| foreground             | string         | Path to foreground image/sprite (depends on `type`)  |
+| type                   | string         | Cutscene type (see below)                            |
 | heading                | string         | Heading text                                         |
 | body                   | string         | Body Text                                            |
 
+# Cutscene Types
+Jazzhands' cutscene engine offers 2 basic 'types' of cutscene, to differentiate dialogue between characters and receiving an item. These can be switched by changing the `type` field of a given frame, to one of the following.
+* `dialogue` (recommended image size 1178x1899, yes - this is a weird resolution)
+* `showcase` (recommended image size 1024x1024)
 
