@@ -30,6 +30,7 @@ The `statistics` object stores all of a users primary data regarding their play 
 | `beats_hit`    | Integer | Total Number of beats the user has hit. |
 | `beats_missed` | Integer | Total Number of beats missed.           |
 | `songs_played` | Integer | Total Number of songs played.           |
+| `player_level` | Integer | Level of the player                     |
 
 ### How is level progress stored?
 Information on level completion is stored as part of the `leaderboard` rather than the direct `savefile` instance. This is to avoid hefty loading times on game entry, and allows this to be broken down & optimised into a per-level event. Why load 400 plays of a rock level, if the user is going to play techno? See the [Leaderboard Schema](https://github.com/tobybenjaminclark/jazzhands/wiki/Leaderboard-Schema) section for more information.
