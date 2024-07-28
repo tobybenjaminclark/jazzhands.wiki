@@ -1,3 +1,6 @@
+
+> ⚠️ These aren't really used much in the codebase - this schema hasn't really been implemented, but can be if we ever transition to some online scoreboard system (would be cool).
+
 ### What is a Leaderboard?
 In Jazzhands, a 'leaderboard' is used to store progress on a level, across multiple `savefile` instances. By extension, these are then responsible for the calculated tracking of progress, for a specific user, across the story mode, alongside freeplay mode. Since record instances are stored against the `savefile.id` primary key - you can effectively filter plays for a singular user from an entire leaderboard.
 
