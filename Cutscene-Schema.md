@@ -20,7 +20,7 @@
 | heading                | string         | Heading text                                           |
 | body                   | string         | Body Text                                              |
 | sound_effect           | ? string       | Optional path to a `.ogg` sound effect to play on frame|
-| sound_loop.            | ? string       | Optional path to a `.ogg` sound loop to play from point|
+| sound_loop             | ? string       | Optional path to a `.ogg` sound loop to play from point|
 
 # Cutscene Types
 Jazzhands' cutscene engine offers 2 basic 'types' of cutscene, to differentiate dialogue between characters and receiving an item. These can be switched by changing the `type` field of a given frame, to one of the following.
