@@ -27,6 +27,7 @@ The 'level_data' object is stored within the 'level' object and stores metadata 
 | `description`| String | Description providing context or details.         |
 | `background` | String | Path to the image file for the level's background.|
 | `song`       | String | Path to the audio file for the level's soundtrack. |
+| `speed`      | Integer | (Optional) Beat speed (lower is faster, default is 6) |
 
 #### `event` Object
 The 'event' object is stored as part of a list within the 'level' object, and stores an events type, and the 'event_data' - which can be seen as specific information related to the event instance, or arguments passed to the event type's constructor.
