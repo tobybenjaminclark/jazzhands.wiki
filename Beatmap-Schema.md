@@ -46,6 +46,7 @@ The beat event data is related to the 'beat' event, which is when the symbol app
 | `time`   | Int    | Time in ms when the beat event occurs.        |
 | `symbol` | String in **Symbols** | Symbol associated with the beat event.        |
 | `side`   | String in **Sides** | Side associated with the beat event.          |
+| `speed`   | Int | (Optional) Specific Beat speed (lower is faster, default is 6) |
 
 #### `event_data` for `bouldered_beat`
 The beat event data is related to the 'bouldered_beat' event, which is when a boulder falls, and only once hit with an amplification module can be destroyed, revealing the internal symbol which must be matched to get the point.
@@ -55,6 +56,7 @@ The beat event data is related to the 'bouldered_beat' event, which is when a bo
 | `time`   | Int    | Time in ms when the beat event occurs.        |
 | `symbol` | String in **Symbols** | Symbol internal of the boulder.        |
 | `side`   | String in **Sides** | Side associated with the beat event.          |
+| `speed`   | Int | (Optional) Specific Beat speed (lower is faster, default is 6) |
 
 #### `event_data` for `space_junk_beat`
 The beat event data is related to the 'space_junk_beat` event, which is when a space junk falls, and only once hit with an amplification module can be destroyed, revealing the internal symbol which must be matched to get the point.
@@ -64,6 +66,7 @@ The beat event data is related to the 'space_junk_beat` event, which is when a s
 | `time`   | Int    | Time in ms when the beat event occurs.        |
 | `symbol` | String in **Symbols** | Symbol internal of the boulder.        |
 | `side`   | String in **Sides** | Side associated with the beat event.          |
+| `speed`   | Int | (Optional) Specific Beat speed (lower is faster, default is 6) |
 
 #### `event_data` for `randombeat`
 The beat event data is related to the 'beat' event, which is when the symbol switches randomly as it appears on the screen and the user has to match it's final state (provided by the `symbol` parameter. It stores the specific attributes needed for the 'beat' event instance.
@@ -73,6 +76,7 @@ The beat event data is related to the 'beat' event, which is when the symbol swi
 | `time`   | Int    | Time in ms when the beat event occurs.        |
 | `symbol` | String in **Symbols** | Final associated with the beat event.        |
 | `side`   | String in **Sides** | Side associated with the beat event.          |
+| `speed`   | Int | (Optional) Specific Beat speed (lower is faster, default is 6) |
 
 #### `event_data` for `bad_beat`
 The beat event data is related to the 'bad_beat' event, which is when the symbol appears on the screen and the user has to ignore it; if the user hit's this, they lose points. It stores the specific attributes needed for the 'bad_beat' event instance.
@@ -82,6 +86,7 @@ The beat event data is related to the 'bad_beat' event, which is when the symbol
 | `time`   | Int    | Time in ms when the bad beat event occurs.        |
 | `symbol` | String in **Symbols** | Symbol associated with the bad beat event.        |
 | `side`   | String in **Sides** | Side associated with the bad beat event.          |
+| `speed`   | Int | (Optional) Specific Beat speed (lower is faster, default is 6) |
 
 #### `event_data` for `hold`
 This beat event data is related to the 'hold' event, which is when the symbol appears on the screen, and the user has to hold the symbol for a specific amount of time to match it. It stores the specific attributes needed for the 'hold' event instance.
@@ -92,6 +97,7 @@ This beat event data is related to the 'hold' event, which is when the symbol ap
 | `end_time`  | Float  | Time in seconds when the hold event ends.       |
 | `symbol`    | String in **Symbols** | Symbol associated with the hold event.          |
 | `side`      | String in **Sides** | Side associated with the hold event.            |
+| `speed`   | Int | (Optional) Specific Beat speed (lower is faster, default is 6) |
 
 ---
 
